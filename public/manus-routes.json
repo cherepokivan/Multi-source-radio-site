@@ -1,0 +1,7 @@
+{
+  "routes": [
+    { "path": "/", "title": "Multi-source Radio" },
+    { "path": "/listen", "title": "Слушать эфир" },
+    { "path": "/control", "title": "Пульт эфира" }
+  ]
+}
